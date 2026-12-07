@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MPL-2.0
 # Сбор состояния HDMI и причин пробуждения. Отчёт содержит только выбранные поля.
 set -u -o pipefail
 
